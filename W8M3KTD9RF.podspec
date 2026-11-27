@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'W8M3KTD9RF'
-  s.version          = '5.4.1'
+  s.version          = '5.4.2'
   s.summary          = 'sdk W8M3KTD9RF.'
 
 # This description is used to generate tags and improve search results.
@@ -34,9 +34,9 @@ TODO: Add long description of the pod here.
   s.public_header_files = ['W8M3KTD9RF/Classes/**/JovnAdFacade.h', 'W8M3KTD9RF/Classes/**/JovnAdKernel.h', 'W8M3KTD9RF/Classes/**/JovnAdSpec.h', 'W8M3KTD9RF/Classes/**/JovnOpenerAd.h', 'W8M3KTD9RF/Classes/**/JovnBridgeAd.h', 'W8M3KTD9RF/Classes/**/JovnBonusAd.h', 'W8M3KTD9RF/Classes/**/JovnStripAd.h', 'W8M3KTD9RF/Classes/**/JovnMosaicAd.h', 'W8M3KTD9RF/Classes/**/JovnMosaicBatch.h', 'W8M3KTD9RF/Classes/**/JovnMosaicBoard.h']
   s.vendored_libraries = 'W8M3KTD9RF/Libraries/libW8M3KTD9RF-iOS.a'
 
-  s.frameworks = "Foundation","UIKit","MobileCoreServices","CoreGraphics","Security","SystemConfiguration","CoreTelephony","AdSupport","CoreData","StoreKit","AVFoundation","MediaPlayer","CoreMedia","WebKit","Accelerate","CoreLocation","AVKit","MessageUI","QuickLook","AudioToolBox","JavaScriptCore","CoreMotion","Photos"
-  s.libraries = "z","resolv.9","sqlite3","c++","c++abi"
-  s.dependency 'ToBid-iOS/GDTAdapter','5.5.3'
-  s.dependency 'ToBid-iOS/AdScopeAdapter','5.5.3'
+  s.frameworks = "Foundation","UIKit","MobileCoreServices","CoreGraphics","Security","SystemConfiguration","CoreTelephony","AdSupport","CoreData","StoreKit","AVFoundation","MediaPlayer","CoreMedia","WebKit","Accelerate","CoreLocation","AVKit","MessageUI","QuickLook","AudioToolBox","JavaScriptCore","CoreMotion","Photos","SpriteKit","SafariServices","ImageIO","CoreML"
+  s.libraries = "z","resolv.9","sqlite3","c++","c++abi","bz2"
+  s.dependency 'ToBid-iOS-RC/GDTAdapter','5.10.5'
+  s.dependency 'ToBid-iOS-RC/AdScopeAdapter','5.10.5'
   s.static_framework = true
 end
